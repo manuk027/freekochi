@@ -18,35 +18,6 @@ const EVENTS = [
 
 ];
 
-const ADS = [
-  {
-    id: "ad-fort-kochi-roasters",
-    sponsor: "Fort Kochi Roasters",
-    tag: "Sponsored · Café",
-    title: "Christmas Plum Cake & Artisanal Filter Coffee",
-    description: "Warm festive bakes and single-origin Malabar coffee steps away from the Princess Street carols.",
-    schedule: "Open Daily · 8:00 AM – 10:30 PM",
-    location: "Princess Street, Fort Kochi",
-    address: "Opposite Loafers Corner, Fort Kochi 682001",
-    image: "images/christmas-carol-princess-street.jpg",
-    ctaText: "Get Directions",
-    ctaHref: "https://www.google.com/maps/search/?api=1&query=Princess+Street+Fort+Kochi"
-  },
-  {
-    id: "ad-vembanad-sunset-cruise",
-    sponsor: "Kochi Backwater Cruises",
-    tag: "Sponsored · Experience",
-    title: "Vembanad Lake Sunset & New Year Boat Ride",
-    description: "90-minute evening cruise past Bolgatty, Willingdon Island, and Marine Drive with live acoustic music.",
-    schedule: "Dec 15 – Jan 5 · 5:00 PM & 6:45 PM",
-    location: "Marine Drive Boat Jetty",
-    address: "Shanmugham Rd, Marine Drive, Ernakulam 682031",
-    image: "images/marine-drive-sunset-music.jpg",
-    ctaText: "View Jetty Map",
-    ctaHref: "https://www.google.com/maps/search/?api=1&query=Marine+Drive+Boat+Jetty+Kochi"
-  }
-];
-
 const state = {
   activeEvent: null
 };
@@ -111,6 +82,9 @@ function renderAdCard() {
         </div>
         <div class="ad-native-wrap">
           <div id="container-18d32bac10501f16d961f848faa61f19"></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-outline" style="flex:1;" href="https://arwf.org/4/2cf565afd57d3d36103869e77b77fe13" target="_blank" rel="noopener noreferrer sponsored">Explore Festive Offers</a>
         </div>
       </div>
     </article>
