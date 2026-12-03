@@ -101,66 +101,54 @@ function renderEventCard(ev) {
   `;
 }
 
-function renderAdCard(ad) {
+function renderAdCard() {
   return `
-    <article class="event-card ad-card" aria-label="Sponsored promotion from ${ad.sponsor}">
-      <div class="card-media">
-        <img src="${ad.image}" alt="${ad.title}" loading="lazy" />
-      </div>
+    <article class="event-card ad-card" aria-label="Sponsored advertisement">
       <div class="card-body">
         <div class="card-eyebrow">
-          <span>${ad.sponsor}</span>
+          <span>Sponsored</span>
           <span class="card-sponsored-tag">Ad</span>
         </div>
-        <h2 class="card-title">${ad.title}</h2>
-        <p class="card-desc">${ad.description}</p>
-        <ul class="meta-list">
-          <li class="meta-item">
-            <svg class="meta-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 7v5l3 2"/>
-            </svg>
-            <div>
-              <strong>${ad.tag}</strong>
-              <span class="meta-sub">${ad.schedule}</span>
-            </div>
-          </li>
-          <li class="meta-item">
-            <svg class="meta-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
-              <circle cx="12" cy="11" r="2.2"/>
-            </svg>
-            <div>
-              <strong>${ad.location}</strong>
-              <span class="meta-sub">${ad.address}</span>
-            </div>
-          </li>
-        </ul>
-        <div class="card-actions">
-          <a class="btn btn-outline" style="flex:1;" href="${ad.ctaHref}" target="_blank" rel="noopener noreferrer">${ad.ctaText}</a>
+        <div class="ad-native-wrap">
+          <div id="container-18d32bac10501f16d961f848faa61f19"></div>
         </div>
       </div>
     </article>
   `;
 }
 
+let adsterraLoaded = false;
+function loadAdsterraNativeBanner() {
+  if (adsterraLoaded) return;
+  const container = document.getElementById("container-18d32bac10501f16d961f848faa61f19");
+  if (!container) return;
+  adsterraLoaded = true;
+  const s = document.createElement("script");
+  s.async = true;
+  s.setAttribute("fetchpriority", "high");
+  s.dataset.cfasync = "false";
+  s.src = "https://bicea.org/21/18d32bac10501f16d961f848faa61f19";
+  document.body.appendChild(s);
+}
+
 function render() {
   countEl.textContent = `${EVENTS.length} free ${EVENTS.length === 1 ? "event" : "events"} in Kochi`;
 
   const cards = [];
-  let adIndex = 0;
+  let adInserted = false;
 
   EVENTS.forEach((ev, idx) => {
     cards.push(renderEventCard(ev));
-    const shouldInsertAd = (idx + 1) % 3 === 0 || (EVENTS.length < 3 && idx === EVENTS.length - 1);
-    if (shouldInsertAd && adIndex < ADS.length) {
-      cards.push(renderAdCard(ADS[adIndex]));
-      adIndex++;
+    const shouldInsertAd = !adInserted && ((idx + 1) % 3 === 0 || (EVENTS.length < 3 && idx === EVENTS.length - 1));
+    if (shouldInsertAd) {
+      cards.push(renderAdCard());
+      adInserted = true;
     }
   });
 
   gridEl.innerHTML = cards.join("");
 
+  loadAdsterraNativeBanner();
   animateCards();
 }
 

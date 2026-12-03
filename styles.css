@@ -231,6 +231,23 @@ main {
   text-transform: uppercase;
 }
 
+.ad-native-wrap {
+  width: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-ad-slot {
+  margin-top: 2.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .card-media {
   position: relative;
   aspect-ratio: 16 / 10;
