@@ -15,6 +15,22 @@ const EVENTS = [
     image: "images/christmas-carol-princess-street.jpg",
     mapQuery: "Princess+Street+Fort+Kochi"
   },
+  {
+    id: "mvr-live-at-kochi",
+    title: "MVR Live At Kochi",
+    category: "Music & Outdoors",
+    area: "Kaloor",
+    date: "Thu, Dec 31, 2026",
+    time: "5:00 PM onwards",
+    isoStart: "20261231T170000",
+    isoEnd: "20270101T003000",
+    venue: "JLN Stadium Ground",
+    address: "Kaloor, Kochi, Kerala 682017",
+    description: "New Year's Eve live music festival and countdown featuring MVR and guest artists with Malayalam hip-hop, EDM, and live performances.",
+    note: "Presented at JLN Stadium Ground, Kaloor. Arrive early for smooth entry.",
+    image: "images/mvr_live_at_kochi.jpeg",
+    mapQuery: "JLN+Stadium+Ground+Kaloor+Kochi"
+  }
 
 ];
 
