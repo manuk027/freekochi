@@ -1,21 +1,5 @@
 const EVENTS = [
   {
-    id: "christmas-carol-princess-street",
-    title: "Christmas Eve Stars & Carols on Princess Street",
-    category: "Culture & Carnival",
-    area: "Fort Kochi",
-    date: "Thu, Dec 24, 2026",
-    time: "6:30 PM – 9:30 PM",
-    isoStart: "20261224T183000",
-    isoEnd: "20261224T213000",
-    venue: "Princess Street & Santa Cruz Basilica Precinct",
-    address: "Princess St, Fort Kochi, Kochi 682001",
-    description: "Stroll beneath glowing traditional Kochi Christmas stars, colonial-era facades, and open-air community carol singing on Christmas Eve.",
-    note: "Free public street celebration. Pedestrian-friendly evening atmosphere.",
-    image: "images/christmas-carol-princess-street.jpg",
-    mapQuery: "Princess+Street+Fort+Kochi"
-  },
-  {
     id: "mvr-live-at-kochi",
     title: "MVR Live At Kochi",
     category: "Music & Outdoors",
@@ -30,6 +14,22 @@ const EVENTS = [
     note: "Presented at JLN Stadium Ground, Kaloor. Arrive early for smooth entry.",
     image: "images/mvr_live_at_kochi.jpeg",
     mapQuery: "JLN+Stadium+Ground+Kaloor+Kochi"
+  },
+  {
+    id: "stephan-devasy-live",
+    title: "Stephan Devasy live",
+    category: "Music & Carnival",
+    area: "Fort Kochi",
+    date: "Thu, Dec 31, 2026",
+    time: "8:00 PM onwards",
+    isoStart: "20261231T200000",
+    isoEnd: "20270101T003000",
+    venue: "Parade Ground, Fort Kochi",
+    address: "Parade Ground Rd, Fort Kochi, Kochi 682001",
+    description: "Live New Year's Eve concert by renowned pianist and musician Stephen Devassy as part of the Cochin Carnival celebrations leading up to midnight.",
+    note: "Free public entry at Parade Ground, Fort Kochi. Arrive early for a good spot.",
+    image: "images/stephan_devasy.jpeg",
+    mapQuery: "Parade+Ground+Fort+Kochi"
   }
 
 ];
